@@ -1,0 +1,113 @@
+.All{
+    background-color:  rgb(255, 218, 229);
+    width: 100%;
+
+    
+}
+.banner{
+    background-color: rgb(255, 218, 229);
+    position: sticky;
+    top: 0;
+    height: 70px;
+}
+.face
+{
+    background: url(image/https___www_etsy.com_au_listing_1843886670__ref=share_ios_native_control) no-repeat center/cover ;
+    text-align: center;
+    color: white;
+
+    height: 400px;
+}
+
+.MG
+    {
+
+
+  font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size : xx-large;
+
+    }
+.discret
+{
+    background-color: rgb(255, 218, 229);
+text-align: left;
+font-family: serif;
+width: 100%;
+}
+.bin
+{
+position: fixed;
+top: 510px;
+right: 0;
+height: 50px;
+width: 40px;
+border-color: white;
+background: transparent;
+}
+.setting
+{
+position: fixed;
+top: 560px;
+right: 0;
+height: 50px;
+width: 40px;
+border-color: white;
+background: transparent;
+}
+.b2{
+    color: white;
+    background: transparent;
+    height: 40px;
+}
+.b1{
+    color: white;
+    background-color: rgb(200, 154, 122);
+    height: 40px;
+}
+
+div.item1{
+display: inline-block;
+width: 49%;
+height: 500px;
+}
+div.item2{
+display: inline-block;
+width: 49%;
+height: 500px;
+}
+img
+{
+    width: 100%;
+    height: 100%;
+}
+div.item3{
+display: inline-block;
+width: 49%;
+height: 500px;
+
+}
+div.item4{
+display: inline-block;
+width: 49%;
+height: 500px;
+
+
+}
+.cotact{
+    font-size: larger;
+    background-color: rgb(222, 187, 198) ;
+    margin: 0;
+}
+.cotact,.item4{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.item1,.item2{
+display: flex;
+flex-direction: row;
+gap: 30px;
+}
